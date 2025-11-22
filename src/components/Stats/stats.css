@@ -1,0 +1,97 @@
+/* src/components/Stats/stats.css */
+
+.stats-section {
+  background: linear-gradient(135deg, #f8fbff 0%, #fff9f4 100%);
+}
+
+/* small accent text */
+.text-accent {
+  color: #ff6b3d;
+  letter-spacing: 0.12em;
+}
+
+/* each stat box */
+.stat-box {
+  background: #ffffff;
+  border-radius: 1.5rem;
+  padding: 1.5rem 1.25rem;
+  box-shadow: 0 10px 30px rgba(15, 30, 60, 0.06);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.stat-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 38px rgba(15, 30, 60, 0.12);
+}
+
+/* circular icon wrapper */
+.stat-icon-circle {
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-inline: auto;
+}
+
+/* actual icon size */
+.stat-icon {
+  font-size: 2.4rem;
+}
+
+/* number + label */
+.stat-number {
+  font-weight: 800;
+  font-size: 1.9rem;
+  margin-bottom: 0.15rem;
+  color: #102a43;
+}
+
+.stat-label {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* soft background color utilities for circles */
+.bg-primary-soft {
+  background: rgba(31, 111, 235, 0.12);
+}
+
+.bg-orange-soft {
+  background: rgba(255, 107, 61, 0.12);
+}
+
+.bg-purple-soft {
+  background: rgba(139, 92, 246, 0.12);
+}
+
+.bg-green-soft {
+  background: rgba(34, 197, 94, 0.12);
+}
+
+.bg-gold-soft {
+  background: rgba(234, 179, 8, 0.14);
+}
+
+/* mobile tweaks */
+@media (max-width: 575.98px) {
+  .stat-box {
+    padding: 1.1rem 0.75rem;
+    border-radius: 1.1rem;
+  }
+
+  .stat-icon-circle {
+    width: 76px;
+    height: 76px;
+  }
+
+  .stat-icon {
+    font-size: 2.1rem;
+  }
+
+  .stat-number {
+    font-size: 1.6rem;
+  }
+}
